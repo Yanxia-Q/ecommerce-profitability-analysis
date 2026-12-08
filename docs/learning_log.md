@@ -112,3 +112,25 @@
 
 ### Decisions I would do differently
 - Write down each threshold with its reason and test its sensitivity as soon as I define it, instead of adding the justification afterwards.
+
+## Phase 4 — Q3: Loyalty customers and discount dependency
+
+### What I did
+- Counted completed orders per customer myself (instead of the unreliable `customer_order_count`) and grouped customers into four loyalty tiers
+- Defined each vague term in the question (high-tier, full price, heavy discount, discount cycle, dependent) with a threshold and a reason
+- Compared full-price share, heavy-discount share, discount rate, CM % and coupon use across tiers
+- Identified sale months from the data, since there is no promotion calendar, and checked whether loyal customers buy more in them
+- Wrote up the findings in `docs/q3_loyalty_discount_analysis.md` and the summary of all three questions in `docs/project_overview.md`
+
+### What I learned
+- **A "no difference" result is still a finding.** All loyalty tiers behave the same way, so the answer is that loyal customers are *not* more discount-dependent. The real issue is business-wide: 99% of sales are discounted.
+- **Dependency is relative:** it only means something compared with other customers, so every metric was compared across tiers.
+- **Defining "heavy discount" with a previous result:** I used 40%, because Q1 showed that profit per purchase collapses above 40%. Linking definitions across questions makes the story more consistent.
+- **When something isn't in the data, look for it in the data's behaviour:** there is no promotion calendar, but the discount rate by month clearly shows the sale periods (November, December, July).
+- **Frequency depends on tenure:** customers who joined earlier have had more time to place orders, which is a limitation of a simple order count.
+
+### What I found confusing
+- How to answer "do they buy full price?" when almost nobody buys at full price at all.
+
+### Decisions I would do differently
+- Check how common the behaviour in the question is across the whole business before splitting customers into groups: the 1% full-price share from Q1 already pointed to a business-wide answer.
