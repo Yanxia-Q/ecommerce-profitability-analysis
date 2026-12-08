@@ -1,0 +1,152 @@
+product_category,brand,net_revenue,cm_pct,category_cm_pct,cm_pct_gap,revenue_share_in_category,flag
+Automotive,Castrol,2081456.97,0.249,0.302,-0.053,0.175,Flagged
+Automotive,Mobil,1917857.62,0.3,0.302,-0.002,0.161,Not flagged
+Automotive,Bridgestone,1401504.4,0.341,0.302,0.039,0.118,Not flagged
+Automotive,Goodyear,1341639.38,0.388,0.302,0.086,0.113,Not flagged
+Automotive,Continental,1177020.84,0.252,0.302,-0.05,0.099,Not flagged
+Automotive,Yakima,1120377.16,0.275,0.302,-0.027,0.094,Not flagged
+Automotive,Michelin,899952.37,0.31,0.302,0.008,0.076,Not flagged
+Automotive,Thule,731025.78,0.274,0.302,-0.028,0.062,Not flagged
+Automotive,Valvoline,666065.1,0.412,0.302,0.109,0.056,Not flagged
+Automotive,Bosch,544325.28,0.253,0.302,-0.049,0.046,Not flagged
+Baby & Kids,Gerber,1108497.7,0.346,0.416,-0.071,0.158,Flagged
+Baby & Kids,Baby Einstein,893993.93,0.479,0.416,0.063,0.127,Not flagged
+Baby & Kids,Chicco,866395.43,0.392,0.416,-0.025,0.123,Not flagged
+Baby & Kids,Evenflo,790565.5,0.33,0.416,-0.086,0.112,Flagged
+Baby & Kids,VTech,721101.2,0.439,0.416,0.023,0.103,Not flagged
+Baby & Kids,Huggies,690638.46,0.422,0.416,0.006,0.098,Not flagged
+Baby & Kids,Graco,619703.19,0.539,0.416,0.122,0.088,Not flagged
+Baby & Kids,Britax,557352.84,0.445,0.416,0.029,0.079,Not flagged
+Baby & Kids,Pampers,433894.27,0.395,0.416,-0.021,0.062,Not flagged
+Baby & Kids,Fisher-Price,347451.58,0.441,0.416,0.025,0.049,Not flagged
+Beauty & Personal Care,Kiehl's,520444.74,0.418,0.431,-0.013,0.157,Not flagged
+Beauty & Personal Care,Maybelline,431973.92,0.447,0.431,0.016,0.13,Not flagged
+Beauty & Personal Care,Benefit,415089.34,0.458,0.431,0.027,0.125,Not flagged
+Beauty & Personal Care,MAC,395664.44,0.403,0.431,-0.028,0.119,Not flagged
+Beauty & Personal Care,Clinique,364817.44,0.388,0.431,-0.043,0.11,Flagged
+Beauty & Personal Care,NARS,339397.1,0.428,0.431,-0.003,0.102,Not flagged
+Beauty & Personal Care,Revlon,274904.95,0.457,0.431,0.026,0.083,Not flagged
+Beauty & Personal Care,CoverGirl,231157.64,0.443,0.431,0.012,0.07,Not flagged
+Beauty & Personal Care,L'Oreal,178656.12,0.454,0.431,0.022,0.054,Not flagged
+Beauty & Personal Care,Estée Lauder,162740.16,0.448,0.431,0.017,0.049,Not flagged
+Books & Media,McGraw-Hill,302102.67,0.44,0.404,0.037,0.159,Not flagged
+Books & Media,Scholastic,242038.83,0.377,0.404,-0.026,0.127,Not flagged
+Books & Media,Pearson,218500.56,0.351,0.404,-0.053,0.115,Flagged
+Books & Media,HarperCollins,214385.91,0.396,0.404,-0.008,0.113,Not flagged
+Books & Media,Hachette,210301.86,0.381,0.404,-0.022,0.111,Not flagged
+Books & Media,Simon & Schuster,204163.91,0.391,0.404,-0.012,0.107,Not flagged
+Books & Media,Penguin,189055.5,0.397,0.404,-0.007,0.099,Not flagged
+Books & Media,Audible,179894.91,0.465,0.404,0.062,0.095,Not flagged
+Books & Media,Random House,140439.41,0.446,0.404,0.042,0.074,Not flagged
+Electronics,OnePlus,3710407.8,0.272,0.249,0.023,0.123,Not flagged
+Electronics,Asus,3526724.6,0.241,0.249,-0.008,0.117,Not flagged
+Electronics,HP,3323044.52,0.279,0.249,0.029,0.111,Not flagged
+Electronics,LG,2978437.99,0.219,0.249,-0.03,0.099,Not flagged
+Electronics,Samsung,2763684.08,0.219,0.249,-0.03,0.092,Not flagged
+Electronics,Sony,2709958.14,0.224,0.249,-0.025,0.09,Not flagged
+Electronics,Xiaomi,2520799.16,0.235,0.249,-0.014,0.084,Not flagged
+Electronics,Apple,2302814.73,0.267,0.249,0.018,0.077,Not flagged
+Electronics,Google,2187145.2,0.254,0.249,0.005,0.073,Not flagged
+Electronics,Dell,1997184.96,0.268,0.249,0.019,0.066,Not flagged
+Electronics,Microsoft,1449065.85,0.257,0.249,0.008,0.048,Not flagged
+Electronics,Lenovo,602148.79,0.286,0.249,0.037,0.02,Not flagged
+Fashion,Puma,709378.83,0.424,0.41,0.014,0.133,Not flagged
+Fashion,Louis Vuitton,623647.05,0.454,0.41,0.044,0.117,Not flagged
+Fashion,H&M,603834.56,0.497,0.41,0.087,0.113,Not flagged
+Fashion,Zara,594707.58,0.362,0.41,-0.048,0.111,Flagged
+Fashion,Gucci,594289.41,0.4,0.41,-0.01,0.111,Not flagged
+Fashion,Forever 21,561689.85,0.392,0.41,-0.018,0.105,Not flagged
+Fashion,Tommy Hilfiger,337801.83,0.427,0.41,0.017,0.063,Not flagged
+Fashion,Mango,309390.79,0.342,0.41,-0.068,0.058,Not flagged
+Fashion,Calvin Klein,289422.61,0.502,0.41,0.092,0.054,Not flagged
+Fashion,Nike,267448.06,0.347,0.41,-0.063,0.05,Not flagged
+Fashion,Adidas,230431.59,0.335,0.41,-0.075,0.043,Not flagged
+Fashion,Levi's,228820.6,0.309,0.41,-0.101,0.043,Not flagged
+Grocery,Unilever,295349.31,0.475,0.45,0.025,0.145,Not flagged
+Grocery,Coca-Cola,278447.81,0.455,0.45,0.005,0.136,Not flagged
+Grocery,Mondelez,275096.98,0.427,0.45,-0.023,0.135,Not flagged
+Grocery,Kraft Heinz,236497.72,0.467,0.45,0.017,0.116,Not flagged
+Grocery,PepsiCo,210202.5,0.443,0.45,-0.007,0.103,Not flagged
+Grocery,P&G,201197.82,0.445,0.45,-0.005,0.099,Not flagged
+Grocery,General Mills,189448.28,0.499,0.45,0.049,0.093,Not flagged
+Grocery,Nestle,134599.51,0.449,0.45,-0.001,0.066,Not flagged
+Grocery,Kellogg's,122005.47,0.446,0.45,-0.005,0.06,Not flagged
+Grocery,Mars,99062.29,0.323,0.45,-0.127,0.049,Not flagged
+Health & Wellness,Johnson & Johnson,1019843.42,0.441,0.372,0.069,0.154,Not flagged
+Health & Wellness,Philips,898721.65,0.346,0.372,-0.027,0.136,Not flagged
+Health & Wellness,Braun,775330.4,0.355,0.372,-0.017,0.117,Not flagged
+Health & Wellness,Garmin,727477.98,0.425,0.372,0.052,0.11,Not flagged
+Health & Wellness,Pure Vitamin,701365.23,0.342,0.372,-0.03,0.106,Flagged
+Health & Wellness,Omron,641435.17,0.358,0.372,-0.015,0.097,Not flagged
+Health & Wellness,GNC,625856.79,0.376,0.372,0.003,0.095,Not flagged
+Health & Wellness,CVS Health,563047.81,0.374,0.372,0.002,0.085,Not flagged
+Health & Wellness,Fitbit,402029.9,0.286,0.372,-0.087,0.061,Not flagged
+Health & Wellness,Pfizer,253299.17,0.34,0.372,-0.032,0.038,Not flagged
+Home & Kitchen,Williams-Sonoma,1951678.72,0.42,0.392,0.029,0.246,Not flagged
+Home & Kitchen,Wayfair,1159127.26,0.347,0.392,-0.044,0.146,Flagged
+Home & Kitchen,Target,1148541.37,0.372,0.392,-0.02,0.145,Not flagged
+Home & Kitchen,Home Depot,1016505.3,0.376,0.392,-0.016,0.128,Not flagged
+Home & Kitchen,Walmart,964109.5,0.382,0.392,-0.01,0.121,Not flagged
+Home & Kitchen,IKEA,828307.58,0.435,0.392,0.043,0.104,Not flagged
+Home & Kitchen,Crate & Barrel,495944.67,0.369,0.392,-0.022,0.062,Not flagged
+Home & Kitchen,Pottery Barn,373616.61,0.44,0.392,0.049,0.047,Not flagged
+Home Appliances,Whirlpool,2994314.01,0.334,0.329,0.005,0.165,Not flagged
+Home Appliances,Dyson,2639502.53,0.323,0.329,-0.006,0.145,Not flagged
+Home Appliances,Samsung,2326066.3,0.307,0.329,-0.022,0.128,Not flagged
+Home Appliances,Electrolux,1941914.57,0.327,0.329,-0.002,0.107,Not flagged
+Home Appliances,Miele,1812416.08,0.363,0.329,0.034,0.1,Not flagged
+Home Appliances,Cuisinart,1764168.15,0.345,0.329,0.016,0.097,Not flagged
+Home Appliances,LG,1537145.56,0.331,0.329,0.003,0.085,Not flagged
+Home Appliances,Bosch,1438959.11,0.317,0.329,-0.012,0.079,Not flagged
+Home Appliances,KitchenAid,931298.48,0.305,0.329,-0.023,0.051,Not flagged
+Home Appliances,Panasonic,782561.35,0.326,0.329,-0.003,0.043,Not flagged
+Jewelry,David Yurman,3277318.18,0.326,0.321,0.005,0.176,Not flagged
+Jewelry,Pandora,2731096.92,0.326,0.321,0.005,0.147,Not flagged
+Jewelry,Mikimoto,2492756.64,0.302,0.321,-0.019,0.134,Not flagged
+Jewelry,Tiffany,1976569.05,0.261,0.321,-0.06,0.106,Flagged
+Jewelry,Tous,1889520.76,0.371,0.321,0.05,0.101,Not flagged
+Jewelry,Cartier,1732855.5,0.321,0.321,0,0.093,Not flagged
+Jewelry,Messika,1401141.99,0.399,0.321,0.078,0.075,Not flagged
+Jewelry,Van Cleef,1146216.46,0.341,0.321,0.02,0.062,Not flagged
+Jewelry,Bvlgari,1078295.91,0.239,0.321,-0.082,0.058,Not flagged
+Jewelry,Swarovski,904771.53,0.317,0.321,-0.004,0.049,Not flagged
+Office Supplies,Avery,1011823.78,0.44,0.437,0.003,0.159,Not flagged
+Office Supplies,Staples,788271.67,0.408,0.437,-0.029,0.124,Not flagged
+Office Supplies,Five Star,662495.69,0.449,0.437,0.012,0.104,Not flagged
+Office Supplies,PaperMate,653111.58,0.499,0.437,0.062,0.103,Not flagged
+Office Supplies,Bic,616819.6,0.437,0.437,0,0.097,Not flagged
+Office Supplies,Post-it,599045.47,0.431,0.437,-0.005,0.094,Not flagged
+Office Supplies,Office Depot,581190.3,0.402,0.437,-0.035,0.091,Not flagged
+Office Supplies,3M,558444.71,0.441,0.437,0.005,0.088,Not flagged
+Office Supplies,Sharpie,480857.4,0.446,0.437,0.009,0.076,Not flagged
+Office Supplies,Mead,413231.13,0.407,0.437,-0.03,0.065,Not flagged
+Pet Supplies,Royal Canin,743018.26,0.48,0.423,0.057,0.163,Not flagged
+Pet Supplies,PetSafe,661248.37,0.452,0.423,0.029,0.145,Not flagged
+Pet Supplies,Blue Buffalo,554311.07,0.378,0.423,-0.045,0.122,Flagged
+Pet Supplies,Kong,530412.72,0.426,0.423,0.003,0.117,Not flagged
+Pet Supplies,Petmate,505011.17,0.366,0.423,-0.057,0.111,Flagged
+Pet Supplies,Hill's,402236.78,0.479,0.423,0.056,0.088,Not flagged
+Pet Supplies,Iams,359234.7,0.389,0.423,-0.034,0.079,Not flagged
+Pet Supplies,Nylabone,331122.17,0.398,0.423,-0.025,0.073,Not flagged
+Pet Supplies,Purina,292388.2,0.436,0.423,0.013,0.064,Not flagged
+Pet Supplies,Arm & Hammer,168001.02,0.333,0.423,-0.09,0.037,Not flagged
+Sports & Outdoors,Adidas,1816968.93,0.34,0.376,-0.036,0.16,Flagged
+Sports & Outdoors,The North Face,1681733.66,0.378,0.376,0.003,0.148,Not flagged
+Sports & Outdoors,Columbia,1497868.42,0.38,0.376,0.005,0.132,Not flagged
+Sports & Outdoors,Puma,1315345.71,0.367,0.376,-0.008,0.116,Not flagged
+Sports & Outdoors,Spalding,1263575.7,0.447,0.376,0.072,0.111,Not flagged
+Sports & Outdoors,Wilson,1029294.36,0.383,0.376,0.008,0.091,Not flagged
+Sports & Outdoors,Reebok,960624.17,0.346,0.376,-0.03,0.085,Not flagged
+Sports & Outdoors,Nike,869085,0.336,0.376,-0.04,0.076,Not flagged
+Sports & Outdoors,Under Armour,756196.06,0.43,0.376,0.054,0.067,Not flagged
+Sports & Outdoors,Patagonia,174855.63,0.313,0.376,-0.063,0.015,Not flagged
+Toys & Games,Fisher-Price,637631.97,0.419,0.424,-0.005,0.164,Not flagged
+Toys & Games,Lego,617988.68,0.447,0.424,0.023,0.159,Not flagged
+Toys & Games,Hasbro,564095.93,0.362,0.424,-0.062,0.145,Flagged
+Toys & Games,Melissa & Doug,445528.31,0.476,0.424,0.053,0.115,Not flagged
+Toys & Games,Nerf,369467.12,0.43,0.424,0.006,0.095,Not flagged
+Toys & Games,Mattel,355920.12,0.436,0.424,0.012,0.092,Not flagged
+Toys & Games,Bandai,334731.44,0.439,0.424,0.016,0.086,Not flagged
+Toys & Games,Barbie,281916.53,0.356,0.424,-0.068,0.073,Not flagged
+Toys & Games,Ravensburger,183367.39,0.504,0.424,0.081,0.047,Not flagged
+Toys & Games,Spin Master,89882.45,0.341,0.424,-0.082,0.023,Not flagged
