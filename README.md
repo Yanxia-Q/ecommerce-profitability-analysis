@@ -20,6 +20,18 @@ A business analysis of an online retailer's sales, built in SQL (BigQuery). It l
 
 ---
 
+## Dashboard
+
+**[Open the interactive dashboard (Looker Studio)](https://datastudio.google.com/reporting/9aaf5071-212e-479f-a2c8-2cddaaa794ee)**: one page per question.
+
+| Q1: Discounts vs profit | Q2: Categories and brands | Q3: Loyalty and discounts |
+|---|---|---|
+| ![Q1 dashboard page](outputs/dashboard/q1_discounts.png) | ![Q2 dashboard page](outputs/dashboard/q2_categories_brands.png) | ![Q3 dashboard page](outputs/dashboard/q3_loyalty.png) |
+
+The dashboard reads from small summary CSV files ([`outputs/dashboard_data/`](outputs/dashboard_data/)), created by [`sql/dashboard_01_data_exports.sql`](sql/dashboard_01_data_exports.sql), so it keeps working even when the BigQuery sandbox tables expire.
+
+---
+
 ## Approach
 
 **Business question → metric → data → method → finding → interpretation → limitation → action**
@@ -35,6 +47,7 @@ A business analysis of an online retailer's sales, built in SQL (BigQuery). It l
 
 - **BigQuery (SQL):** data loading, checks and all analysis (joins, CASE WHEN, CTEs, window functions)
 - **Google Sheets:** first data exploration and spot checks
+- **Looker Studio:** dashboard (one page per question), built on summary CSV exports
 - **Git / GitHub:** version control, built in public
 
 ---
@@ -50,11 +63,15 @@ A business analysis of an online retailer's sales, built in SQL (BigQuery). It l
 │   ├── q3_loyalty_discount_analysis.md   ← Q3
 │   ├── analysis_checklist.md             ← reusable checklist built during the project
 │   └── learning_log.md                   ← what I did, learned and got wrong in each phase
+├── outputs/
+│   ├── dashboard/                        ← screenshots of the three dashboard pages
+│   └── dashboard_data/                   ← summary CSV files used by the dashboard
 └── sql/
     ├── setup_01_row_count_checks.sql     ← upload checks
     ├── q1_01 … q1_05                     ← Q1: discount bands and profitability
     ├── q2_01 … q2_03                     ← Q2: categories and brands
-    └── q3_01 … q3_03                     ← Q3: loyalty tiers and discount behaviour
+    ├── q3_01 … q3_03                     ← Q3: loyalty tiers and discount behaviour
+    └── dashboard_01_data_exports.sql     ← summary tables for the dashboard
 ```
 
 Each SQL file starts with its **purpose, method and outcome**, and ends with its **results** as comments, so it can be read on GitHub without running it.

@@ -4,6 +4,8 @@ A summary of the three business questions, how they were answered and what was f
 Each question has its own detailed document with the full method, results and limitations:
 [Q1](q1_discount_analysis.md) · [Q2](q2_revenue_vs_profit_analysis.md) · [Q3](q3_loyalty_discount_analysis.md)
 
+**Dashboard:** [interactive Looker Studio report](https://datastudio.google.com/reporting/9aaf5071-212e-479f-a2c8-2cddaaa794ee), one page per question.
+
 ---
 
 ## The business problem
