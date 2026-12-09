@@ -1,8 +1,9 @@
 -- Purpose: create the five small summary tables used by the Looker Studio dashboard.
 -- Why: BigQuery Sandbox tables expire after 60 days, which would break a dashboard connected to BigQuery.
 --      Each query below is run once, and its result is saved as a CSV file (Save results -> CSV) in
---      outputs/dashboard_data/. The dashboard uses these CSV files (Looker Studio "File Upload" connector),
---      which do not expire and can be published in the repository.
+--      outputs/dashboard_data/. The CSV files are loaded into Google Sheets, which the dashboard reads
+--      (Looker Studio "Google Sheets" connector). Google Sheets do not expire and, unlike the "File Upload"
+--      connector, display correctly for public viewers who are not signed in.
 -- Method: each export repeats the logic of the analysis files (completed orders only, contribution margin
 --         without tax), so the dashboard shows the same numbers as the documents.
 --         Shares are kept as fractions (0.249 = 24.9%) and formatted as percentages in Looker Studio.

@@ -22,13 +22,13 @@ A business analysis of an online retailer's sales, built in SQL (BigQuery). It l
 
 ## Dashboard
 
-**[Open the interactive dashboard (Looker Studio)](https://datastudio.google.com/reporting/9aaf5071-212e-479f-a2c8-2cddaaa794ee)**: one page per question.
+**[Open the interactive dashboard (Looker Studio)](https://datastudio.google.com/reporting/f4f61bf1-706e-4469-97fe-6ebd9c2d65ab)**: one page per question.
 
 | Q1: Discounts vs profit | Q2: Categories and brands | Q3: Loyalty and discounts |
 |---|---|---|
 | ![Q1 dashboard page](outputs/dashboard/q1_discounts.png) | ![Q2 dashboard page](outputs/dashboard/q2_categories_brands.png) | ![Q3 dashboard page](outputs/dashboard/q3_loyalty.png) |
 
-The dashboard reads from small summary CSV files ([`outputs/dashboard_data/`](outputs/dashboard_data/)), created by [`sql/dashboard_01_data_exports.sql`](sql/dashboard_01_data_exports.sql), so it keeps working even when the BigQuery sandbox tables expire.
+The dashboard reads from small summary tables ([`outputs/dashboard_data/`](outputs/dashboard_data/), created by [`sql/dashboard_01_data_exports.sql`](sql/dashboard_01_data_exports.sql)), loaded into Google Sheets, so it keeps working even when the BigQuery sandbox tables expire.
 
 ---
 
@@ -47,7 +47,7 @@ The dashboard reads from small summary CSV files ([`outputs/dashboard_data/`](ou
 
 - **BigQuery (SQL):** data loading, checks and all analysis (joins, CASE WHEN, CTEs, window functions)
 - **Google Sheets:** first data exploration and spot checks
-- **Looker Studio:** dashboard (one page per question), built on summary CSV exports
+- **Looker Studio:** dashboard (one page per question), built on summary tables stored in Google Sheets
 - **Git / GitHub:** version control, built in public
 
 ---
